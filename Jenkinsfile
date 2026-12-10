@@ -4,6 +4,14 @@ pipeline {
 
     stages {
 
+        stage('Init') {
+            steps {
+                sh '''
+                    docker rm -f fictional-fiesta || true
+                '''
+            }
+        }
+
         stage('Trivy Filesystem Scan') {
             steps {
                 sh '''
