@@ -14,7 +14,7 @@ pipeline{
             }
             steps{
                 sh """
-                    if [ ! -d test]; then
+                    if [ ! -d test ]; then
                     mkdir test
                     else
                         echo "not built"
